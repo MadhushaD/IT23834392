@@ -1,0 +1,1375 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\dinus\\Desktop\\assignment\\Test\\it23834392\\playwright.config.js",
+    "rootDir": "C:/Users/dinus/Desktop/assignment/Test/it23834392",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/dinus/Desktop/assignment/Test/it23834392/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/dinus/Desktop/assignment/Test/it23834392",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests\\singlish-all-tests.spec.js",
+      "file": "tests/singlish-all-tests.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Pos_Fun_0001 - Convert a simple travel statement",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10505,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0001 output: \"සුනිල් පොලට යනවා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:05.875Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-2768b81f4fcccdd26ac6",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0002 - Convert a compound sentence with contrast",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2888,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0002 output: \"අද මම කොළඹ යනවා නමුත් හෙට ගෙදර එනවා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:17.261Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-c4ae96e9b4ea652e5b94",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0003 - Convert conditional family-related sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2714,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0003 output: \"මම ගෙදර යනවනම් අම්මා බත් උයනවා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:20.249Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-00f4b1f9af6970875add",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0004 - Convert education-related sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2759,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0004 output: \"අපි වසර අවසාන විභාගයට පාඩම් කරනවා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:23.171Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-2e00a4a6b1bc0df26e70",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0005 - Convert polite request command",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2818,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0005 output: \"කරුණාකර එලියට යන්න\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:25.999Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-f03372f5f9a516725fc5",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0006 - Convert sentence with negation and punctuation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2966,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0006 output: \"දිනුශ වැරදි වැඩ කරන්නේ නැහැ. ඔහු හොඳ ළමයෙක්.\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:28.986Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-7fb60c1af90067c88261",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0007 - Convert New Year greeting sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2709,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0007 output: \"ඔබටත් ඔබගේ පවුලේ සියලු දෙනාටත් සාමය සතුට පිරි සුබ අලුත් අවුරුද්දක් වේවා!\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:32.107Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-2968ffd1f03e910c3a79",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0008 - Convert informal spoken question",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2859,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0008 output: \"උඹ අරක්කු බිව්වද?\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:34.890Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-1797c0ed5002c8cb9bec",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0009 - Convert hygiene instruction",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2766,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0009 output: \"කෑමට පෙර අත් සෝදන්න\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:37.843Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-4d537ab54ab5d59879d2",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0010 - Convert sports-related future tense sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2790,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0010 output: \"හරි, අපි පන්දුවට පහර දෙන්නම්\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:40.777Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-f76d2d12b92b146aab8f",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0011 - Convert political request sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2970,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0011 output: \"කරුණාකර ගාසා තීරය තුල සිද්ධ වන ඝාතන නවත්වන්න.\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:43.700Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-9b96523be7337f9dadcd",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0012 - Convert slang warning sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10953,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0012 output: \"මේ , උබ ගුටි කන්නෙ නැතුව පලයන්\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:46.734Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-ff5ce26eb96f3e2809d4",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0013 - Convert prohibition notice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2667,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0013 output: \"මෙම ස්ථානයේ දුම් බීම තහනම්\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:12:57.786Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-683a92cdd9621f90be28",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0014 - Convert money request question",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3516,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0014 output: \"නිලන්තට අද සල්ලි ටිකක් දෙන්න පුලුවන්ද?\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:00.555Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-38fc8ca5b74b4267a715",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0015 - Convert confirmation with future action",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3152,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0015 output: \"ඔව් මට සල්ලි දෙන්න පුලුවන්. මම සල්ලි දිලා කතා කරන්න්නම්\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:04.165Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-21b0cef1c4b6fd4f38e4",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0016 - Convert emotional reaction sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2884,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0016 output: \"අනතුරේදි කසුන් හොදටම බය වෙනවා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:07.408Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-4096d761ff979e0f0264",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0017 - Convert instruction with motion verb",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2884,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0017 output: \"සිතුම් මල්ලී නගරයට ගිහින් එන්න\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:10.384Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-3714dca2089826c58a53",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0018 - Convert sports participation sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3226,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0018 output: \"කුසල් ජනිත් අද තරගයට ක්‍රීඩා කරන්න ඕන\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:13.328Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-cb95ae257b42654c291b",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0019 - Convert single compound word sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3038,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0019 output: \"ගමගේරෙදිමහනවා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:16.681Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-26f76264444772d949ed",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0020 - Convert story-like progress sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2890,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0020 output: \"ඉබ්බා ටික ටික දිනුම් කණුව වෙත ලඟා වුනා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:19.836Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-d57331ddb7f93e41393f",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0021 - Convert travel history sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3786,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0021 output: \"මම පෙරේදා කටුනායක ගියා. ගිහිල්ල එන ගමන් ගුවන්තොටුපලටත් ගියා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:22.792Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-418a53a4673b3ba83030",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0022 - Convert present continuous play sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2857,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0022 output: \"අපි දැන් සෙල්ලම් කරනවා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:26.655Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-b982e5367add3f80f4d8",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0023 - Convert political visit announcement",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2592,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0023 output: \"ජනාධිපතිතුමා අනිද්දා කතරගම ට පැමිණෙනවා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:29.547Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-f73ee1b3bf728ab2b2aa",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0024 - Convert eyewitness denial sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2427,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0024 output: \"මම රිය අනතුර ඇස් දෙකෙන් දැක්කෙ නෑ\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:32.161Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-8757ffb7c5aee73e829e",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0025 - Convert thought expression sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2676,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0025 output: \"මම ගෙනු ලමයෙක් ගැන හිටුවා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:34.621Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-05d5baa03e14c046546e",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0026 - Convert informal future intention sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2977,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0026 output: \"ඔයා එන්න හිටන් ඉන්නේඒඑ\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:37.322Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-db22cb3ccb673b44cd9e",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0027 - Convert negative future sports decision",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2478,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0027 output: \"දසුන් ඉන්දියාවේ සෙල්ලම් කරන්න යන්න්නෙ නාආ\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:40.323Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-8ebb17a8258f26021437",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0028 - Convert religious routine sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2658,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0028 output: \"man පන්සල් යනවා හැම පෝය දවසකම\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:42.820Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-df49e4ab88dcce5939c4",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0029 - Convert school homework sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2511,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0029 output: \"අමිල පසලේ ගෙදර වෙඩ කරන්න ඕන\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:45.502Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-750f1cb8f878f4f55a83",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0030 - Convert warning advice sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2859,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0030 output: \"බුදු තාත්තේ bonn එපා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:48.031Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-3e41851180067c064fb7",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0031 - Convert moral advice sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2329,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0031 output: \"ඩේමාපියන්ට ගරු කරන්න පුරුඩු වෙන්න\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:50.918Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-c4d501d810163d07467d",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0032 - Convert polite letter request question",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2399,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0032 output: \"කරුනාකර ගෙදරට ලියුමක් එකක් එවනවද?\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:53.270Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-ae0cf045302cd3173906",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0033 - Convert official notice sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2221,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0033 output: \"මාර්ගයේ අනවසර ඉදිකිරිම් ගලවා ඉවත් කරනු ලෙබෙ\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:55.688Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-1f5e579b9e85eae91b13",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0034 - Convert crime report sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2387,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0034 output: \"රනාලේ සමයන් වෙඩි තබා ගාතනය කරයි\"\n"
+                    },
+                    {
+                      "text": "\nTest results saved to: C:\\Users\\dinus\\Desktop\\assignment\\Test\\it23834392\\test-results\\custom-results.json\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T16:13:57.928Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-b16613837c31951cca21",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-01-31T16:12:02.343Z",
+    "duration": 118380.682,
+    "expected": 34,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

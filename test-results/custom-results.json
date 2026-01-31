@@ -1,0 +1,308 @@
+[
+  {
+    "tcId": "Pos_Fun_0001",
+    "name": "Convert a simple travel statement",
+    "input": "sunil polata yanavaa",
+    "expectedOutput": "සුනිල් පොලට යනවා",
+    "type": "positive",
+    "actualOutput": "සුනිල් පොලට යනවා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0002",
+    "name": "Convert a compound sentence with contrast",
+    "input": "adha mama koLaBA yanavaa namuth heta gedhara enavaa",
+    "expectedOutput": "අද මම කොළඹ යනවා නමුත් හෙට ගෙදර එනවා",
+    "type": "positive",
+    "actualOutput": "අද මම කොළඹ යනවා නමුත් හෙට ගෙදර එනවා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0003",
+    "name": "Convert conditional family-related sentence",
+    "input": "mama gedhara yanavanam ammaa bath uyanavaa",
+    "expectedOutput": "මම ගෙදර යනවනම් අම්මා බත් උයනවා",
+    "type": "positive",
+    "actualOutput": "මම ගෙදර යනවනම් අම්මා බත් උයනවා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0004",
+    "name": "Convert education-related sentence",
+    "input": "api vasara avasaana viBhaagayata paadam karanavaa",
+    "expectedOutput": "අපි වසර අවසාන විභාගයට පාඩම් කරනවා",
+    "type": "positive",
+    "actualOutput": "අපි වසර අවසාන විභාගයට පාඩම් කරනවා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0005",
+    "name": "Convert polite request command",
+    "input": "karuNaakara eliyata yanna",
+    "expectedOutput": "කරුණාකර එලියට යන්න",
+    "type": "positive",
+    "actualOutput": "කරුණාකර එලියට යන්න",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0006",
+    "name": "Convert sentence with negation and punctuation",
+    "input": "dhinusha vaeradhi vaeda karanne naehae. ohu hoDHA Lamayek.",
+    "expectedOutput": "දිනුශ වැරදි වැඩ කරන්නේ නැහැ. ඔහු හොඳ ළමයෙක්.",
+    "type": "positive",
+    "actualOutput": "දිනුශ වැරදි වැඩ කරන්නේ නැහැ. ඔහු හොඳ ළමයෙක්.",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0007",
+    "name": "Convert New Year greeting sentence",
+    "input": "obatath obagee pavulee siyalu dhenaatath saamaya sathuta piri suba aluth avurudhdhak veevaa!",
+    "expectedOutput": "ඔබටත් ඔබගේ පවුලේ සියලු දෙනාටත් සාමය සතුට පිරි සුබ අලුත් අවුරුද්දක් වේවා!",
+    "type": "positive",
+    "actualOutput": "ඔබටත් ඔබගේ පවුලේ සියලු දෙනාටත් සාමය සතුට පිරි සුබ අලුත් අවුරුද්දක් වේවා!",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0008",
+    "name": "Convert informal spoken question",
+    "input": "uBA arakku bivvadha?",
+    "expectedOutput": "උඹ අරක්කු බිව්වද?",
+    "type": "positive",
+    "actualOutput": "උඹ අරක්කු බිව්වද?",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0009",
+    "name": "Convert hygiene instruction",
+    "input": "kaeemata pera ath soodhanna",
+    "expectedOutput": "කෑමට පෙර අත් සෝදන්න",
+    "type": "positive",
+    "actualOutput": "කෑමට පෙර අත් සෝදන්න",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0010",
+    "name": "Convert sports-related future tense sentence",
+    "input": "hari, api pandhuvata pahara dhennam",
+    "expectedOutput": "හරි, අපි පන්දුවට පහර දෙන්නම්",
+    "type": "positive",
+    "actualOutput": "හරි, අපි පන්දුවට පහර දෙන්නම්",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0011",
+    "name": "Convert political request sentence",
+    "input": "karuNaakara gaasaa thiiraya thula sidhDha vana Ghaathana navathvanna.",
+    "expectedOutput": "කරුණාකර ගාසා තීරය තුල සිද්ධ වන ඝාතන නවත්වන්න.",
+    "type": "positive",
+    "actualOutput": "කරුණාකර ගාසා තීරය තුල සිද්ධ වන ඝාතන නවත්වන්න.",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0012",
+    "name": "Convert slang warning sentence",
+    "input": "mee , uba guti kanne naethuva palayan",
+    "expectedOutput": "මේ , උබ ගුටි කන්නෙ නැතුව පලයන්",
+    "type": "positive",
+    "actualOutput": "මේ , උබ ගුටි කන්නෙ නැතුව පලයන්",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0013",
+    "name": "Convert prohibition notice",
+    "input": "mema sThaanayee dhum biima thahanam",
+    "expectedOutput": "මෙම ස්ථානයේ දුම් බීම තහනම්",
+    "type": "positive",
+    "actualOutput": "මෙම ස්ථානයේ දුම් බීම තහනම්",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0014",
+    "name": "Convert money request question",
+    "input": "nilanthata adha salli tikak dhenna puluvandha?",
+    "expectedOutput": "නිලන්තට අද සල්ලි ටිකක් දෙන්න පුලුවන්ද?",
+    "type": "positive",
+    "actualOutput": "නිලන්තට අද සල්ලි ටිකක් දෙන්න පුලුවන්ද?",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0015",
+    "name": "Convert confirmation with future action",
+    "input": "ov mata salli dhenna puluvan. mama salli dhilaa kathaa karannnam",
+    "expectedOutput": "ඔව් මට සල්ලි දෙන්න පුලුවන්. මම සල්ලි දිලා කතා කරන්න්නම්",
+    "type": "positive",
+    "actualOutput": "ඔව් මට සල්ලි දෙන්න පුලුවන්. මම සල්ලි දිලා කතා කරන්න්නම්",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0016",
+    "name": "Convert emotional reaction sentence",
+    "input": "anathureedhi kasun hodhatama baya venavaa",
+    "expectedOutput": "අනතුරේදි කසුන් හොදටම බය වෙනවා",
+    "type": "positive",
+    "actualOutput": "අනතුරේදි කසුන් හොදටම බය වෙනවා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0017",
+    "name": "Convert instruction with motion verb",
+    "input": "sithum mallii nagarayata gihin enna",
+    "expectedOutput": "සිතුම් මල්ලී නගරයට ගිහින් එන්න",
+    "type": "positive",
+    "actualOutput": "සිතුම් මල්ලී නගරයට ගිහින් එන්න",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0018",
+    "name": "Convert sports participation sentence",
+    "input": "kusal janith adha tharagayata kriidaa karanna oona",
+    "expectedOutput": "කුසල් ජනිත් අද තරගයට ක්‍රීඩා කරන්න ඕන",
+    "type": "positive",
+    "actualOutput": "කුසල් ජනිත් අද තරගයට ක්‍රීඩා කරන්න ඕන",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0019",
+    "name": "Convert single compound word sentence",
+    "input": "gamageeredhimahanavaa",
+    "expectedOutput": "ගමගේරෙදිමහනවා",
+    "type": "positive",
+    "actualOutput": "ගමගේරෙදිමහනවා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0020",
+    "name": "Convert story-like progress sentence",
+    "input": "ibbaa tika tika dhinum kaNuva vetha laGAa vunaa",
+    "expectedOutput": "ඉබ්බා ටික ටික දිනුම් කණුව වෙත ලඟා වුනා",
+    "type": "positive",
+    "actualOutput": "ඉබ්බා ටික ටික දිනුම් කණුව වෙත ලඟා වුනා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0021",
+    "name": "Convert travel history sentence",
+    "input": "mama pereedhaa katunaayaka giyaa. gihilla ena gaman guvanthotupalatath giyaa",
+    "expectedOutput": "මම පෙරේදා කටුනායක ගියා. ගිහිල්ල එන ගමන් ගුවන්තොටුපලටත් ගියා",
+    "type": "positive",
+    "actualOutput": "මම පෙරේදා කටුනායක ගියා. ගිහිල්ල එන ගමන් ගුවන්තොටුපලටත් ගියා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0022",
+    "name": "Convert present continuous play sentence",
+    "input": "api dhaen sellam karanavaa",
+    "expectedOutput": "අපි දැන් සෙල්ලම් කරනවා",
+    "type": "positive",
+    "actualOutput": "අපි දැන් සෙල්ලම් කරනවා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0023",
+    "name": "Convert political visit announcement",
+    "input": "janaaDhipathithumaa anidhdhaa katharagama ta paemiNenavaa",
+    "expectedOutput": "ජනාධිපතිතුමා අනිද්දා කතරගම ට පැමිණෙනවා",
+    "type": "positive",
+    "actualOutput": "ජනාධිපතිතුමා අනිද්දා කතරගම ට පැමිණෙනවා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0024",
+    "name": "Convert eyewitness denial sentence",
+    "input": "mama riya anathura aes dheken dhaekke naee",
+    "expectedOutput": "මම රිය අනතුර ඇස් දෙකෙන් දැක්කෙ නෑ",
+    "type": "positive",
+    "actualOutput": "මම රිය අනතුර ඇස් දෙකෙන් දැක්කෙ නෑ",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0025",
+    "name": "Convert thought expression sentence",
+    "input": "mama genu lamayek gaena hituvaa",
+    "expectedOutput": "මම ගැනු ලමයෙක් ගැන හිතුවා",
+    "type": "positive",
+    "actualOutput": "මම ගෙනු ලමයෙක් ගැන හිටුවා",
+    "status": "failed"
+  },
+  {
+    "tcId": "Pos_Fun_0026",
+    "name": "Convert informal future intention sentence",
+    "input": "oyaa enna hitan inneeeee",
+    "expectedOutput": "ඔයා එන්න හිතන් ඉන්නේ",
+    "type": "positive",
+    "actualOutput": "ඔයා එන්න හිටන් ඉන්නේඒඑ",
+    "status": "failed"
+  },
+  {
+    "tcId": "Pos_Fun_0027",
+    "name": "Convert negative future sports decision",
+    "input": "dhasun indhiyaavee sellam karanna yannne naaaa",
+    "expectedOutput": "දසුන් ඉන්දියාවේ සෙල්ලම් කරන්න යන්න්නෙ නෑ",
+    "type": "positive",
+    "actualOutput": "දසුන් ඉන්දියාවේ සෙල්ලම් කරන්න යන්න්නෙ නාආ",
+    "status": "failed"
+  },
+  {
+    "tcId": "Pos_Fun_0028",
+    "name": "Convert religious routine sentence",
+    "input": "man pansal yanavaa haema pooya dhavasakama",
+    "expectedOutput": "මං පන්සල් යනවා හැම පෝය දවසකම",
+    "type": "positive",
+    "actualOutput": "man පන්සල් යනවා හැම පෝය දවසකම",
+    "status": "failed"
+  },
+  {
+    "tcId": "Pos_Fun_0029",
+    "name": "Convert school homework sentence",
+    "input": "amila pasalee gedhara veda karanna oona",
+    "expectedOutput": "අමිල පසලේ ගෙදර වැඩ කරන්න ඕන",
+    "type": "positive",
+    "actualOutput": "අමිල පසලේ ගෙදර වෙඩ කරන්න ඕන",
+    "status": "failed"
+  },
+  {
+    "tcId": "Pos_Fun_0030",
+    "name": "Convert warning advice sentence",
+    "input": "budhu thaaththee bonn epaa",
+    "expectedOutput": "බුදු තාත්තේ bonn එපා",
+    "type": "positive",
+    "actualOutput": "බුදු තාත්තේ bonn එපා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0031",
+    "name": "Convert moral advice sentence",
+    "input": "deemaapiyanta garu karanna purudu venna",
+    "expectedOutput": "ඩේමාපියන්ට ගරු කරන්න පුරුඩු වෙන්න",
+    "type": "positive",
+    "actualOutput": "ඩේමාපියන්ට ගරු කරන්න පුරුඩු වෙන්න",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0032",
+    "name": "Convert polite letter request question",
+    "input": "karunaakara gedharata liyumak ekak evanavadha?",
+    "expectedOutput": "කරුනාකර ගෙදරට ලියුමක් එකක් එවනවද??",
+    "type": "positive",
+    "actualOutput": "කරුනාකර ගෙදරට ලියුමක් එකක් එවනවද?",
+    "status": "failed"
+  },
+  {
+    "tcId": "Pos_Fun_0033",
+    "name": "Convert official notice sentence",
+    "input": "maargayee anavasara idhikirim galavaa ivath karanu lebe",
+    "expectedOutput": "මාර්ගයේ අනවසර ඉදිකිරිම් ගලවා ඉවත් කරනු ලෙබෙ",
+    "type": "positive",
+    "actualOutput": "මාර්ගයේ අනවසර ඉදිකිරිම් ගලවා ඉවත් කරනු ලෙබෙ",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0034",
+    "name": "Convert crime report sentence",
+    "input": "ranaalee samayan vedi thabaa gaathanaya karayi",
+    "expectedOutput": "රනාලේ සමයන් වෙඩි තබා ගාතනය කරයි",
+    "type": "positive",
+    "actualOutput": "රනාලේ සමයන් වෙඩි තබා ගාතනය කරයි",
+    "status": "passed"
+  }
+]
